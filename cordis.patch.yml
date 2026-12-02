@@ -1,0 +1,4 @@
+- insert:
+    - id: dshm-v10-pending-alpha3
+      name: 'dshm-v10-pending-alpha3'
+      inject: [clientModules]
