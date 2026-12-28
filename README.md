@@ -1,3 +1,7 @@
+> **已迁移，请勿再安装本旧包。** 本包已改名为功能描述包名并发布到新仓库（v1.2.0）：
+> https://github.com/huangshou1/dshm-service-pending-alpha3
+> 旧包与新包 entry id 不同，切勿同时安装。若设备上已装本旧包，请先卸载再装新包。
+
 # 必需条目依赖等待 V10-pending（dshm-v10-pending-alpha3）
 
 **故意造成故障的测试插件。只准安装在无数据测试手机（无有效数据、可卸载重装）的 DSHM 实例中。禁止安装到主力平板。**
