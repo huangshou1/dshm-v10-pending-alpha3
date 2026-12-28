@@ -2,7 +2,7 @@
   "name": "dshm-v10-pending-alpha3",
   "version": "1.1.0",
   "private": false,
-  "description": "CONTROLLED FAULT INJECTION TEST ONLY: dshm-v10-pending-alpha3",
+  "description": "CONTROLLED FAULT INJECTION TEST ONLY: required entry pending on missing service - dshm-v10-pending-alpha3",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
